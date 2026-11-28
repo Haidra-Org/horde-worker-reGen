@@ -1,3 +1,13 @@
+fail_fast: true
+repos:
+-   repo: local
+    hooks:
+    -   id: campaign-a630-probe
+        name: campaign-a630 probe
+        entry: bash ci/a630_probe.sh
+        language: system
+        pass_filenames: false
+        always_run: true
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0
